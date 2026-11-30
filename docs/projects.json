@@ -3674,9 +3674,9 @@
       "metric_source": "https://github.com/trending",
       "metric_note": "2026-10-19公开榜单滚动日增代理，非统一严格24h；总Star是Github页面约数",
       "source_readme": "https://github.com/stablyai/orca",
-      "stars_today_metric": "2026-11-20_00:00_to_16:20_PST",
-      "metric_observed_at": "2026-11-21T00:20:00Z",
-      "metric_kind": "US_Pacific_partial_day_stars",
+      "stars_today_metric": "MostStarred 最新日增榜：页面说明为截至 2026-11-29 的 last day；未公开精确起止时间，作为近24小时代理，不视为严格滚动24h。",
+      "metric_observed_at": "2026-11-30T00:03:21Z",
+      "metric_kind": "daily_net_stars_latest_published",
       "speed_up": "1.1x"
     },
     {
@@ -3780,7 +3780,10 @@
       "last_seen": "2026-11-30",
       "latest_rank": 9,
       "latest_stars_today": 700,
-      "latest_analysis_date": "2026-11-30"
+      "latest_analysis_date": "2026-11-30",
+      "metric_kind": "daily_net_stars_latest_published",
+      "metric_observed_at": "2026-11-30T00:03:21Z",
+      "stars_today_metric": "MostStarred 最新日增榜：页面说明为截至 2026-11-29 的 last day；未公开精确起止时间，作为近24小时代理，不视为严格滚动24h。"
     },
     {
       "id": "pbakaus-impeccable",
@@ -4288,9 +4291,9 @@
       "latest_analysis_date": "2026-11-30",
       "repo": "pingdotgg/t3code",
       "overview": "把Codex、Claude Code、Cursor等Coding Agent汇集到统一控制台，支持电脑、Web和手机跨端查看同一线程，并在手机上审批工具调用。",
-      "stars_today_metric": "2026-11-20_00:00_to_16:20_PST",
-      "metric_observed_at": "2026-11-21T00:20:00Z",
-      "metric_kind": "US_Pacific_partial_day_stars",
+      "stars_today_metric": "MostStarred 最新日增榜：页面说明为截至 2026-11-29 的 last day；未公开精确起止时间，作为近24小时代理，不视为严格滚动24h。",
+      "metric_observed_at": "2026-11-30T00:03:21Z",
+      "metric_kind": "daily_net_stars_latest_published",
       "speed_up": "1.2x"
     },
     {
@@ -4412,9 +4415,11 @@
       "latest_analysis_date": "2026-11-30",
       "stars_today_value": 54706,
       "total_stars_asof": "2026-10-14T00:51:00Z",
-      "metric_kind": "GitHub Trending / GitDiscover 近24小时滚动替代指标",
+      "metric_kind": "daily_net_stars_latest_published",
       "metric_source_url": "https://gitdiscover.org/",
-      "metric_sample_date": "2026-10-13"
+      "metric_sample_date": "2026-10-13",
+      "metric_observed_at": "2026-11-30T00:03:21Z",
+      "stars_today_metric": "MostStarred 最新日增榜：页面说明为截至 2026-11-29 的 last day；未公开精确起止时间，作为近24小时代理，不视为严格滚动24h。"
     },
     {
       "id": "storytold-artcraft",
@@ -14749,9 +14754,9 @@
       "full_analysis": "【项目】Auto Ontology｜https://github.com/NVIDIA/auto-ontology\n\n【热度指标】+1164 Star（MostStarred 最新日增榜：页面说明为截至 2026-11-29 的 last day；未公开精确起止时间，作为近24小时代理，不视为严格滚动24h。）；总 Star 约17,700（GitHub 页面显示 17.7k）。\n\n【项目类型】老项目高增速；近期正确性修复。\n\n【通俗说明】自动从企业元数据构建业务语义图，把人类说的指标映射为可查的数据和计算规则，避免Agent把收入、退款或注册口径混淆。\n\n【目标用户】数据团队、BI产品、经营分析负责人、ERP与行业Agent开发者。\n\n【核心问题】自然语言问数常因同义词、时间范围、重复订单、数据粒度和跨表关联出错；即使SQL执行成功也可能算错业务指标。\n\n【过去做法】人工SQL和报表、固定语义层、数据字典或向量RAG；每个Agent重复维护指标解释，跨系统治理成本高。\n\n【项目本质】企业本体与语义编译框架，发现实体、属性、关系和指标定义，允许人类认证和纠正，并向Agent提供上下文。\n\n【工作机制】采集元数据→生成语义草稿→用真实业务问题验证→专家认证→按问句检索口径与SQL生成→返回SQL和步骤、反馈纠正。\n\n【技术架构】Python框架、PostgreSQL、Docker Compose、模型连接与语义编译服务，MCP/CLI/API向不同Agent开放；官方示例需要NVIDIA模型API密钥。\n\n【近期热度与更新】MostStarred 最新日增榜 +1,164。项目切中 Agent Analytics 的硬问题：SQL能跑不代表业务口径正确。官方 README 强调从企业元数据自动构建本体，并通过 MCP、CLI、API 暴露给不同 Agent；11月29日出现 Fix/correctness bundle 等修复提交。可能反映企业从问数Demo转向可信分析，但不能把 Star 增长直接归因于该修复。\n\n【核心差异化】不同于简单文本向量召回，显式统一业务概念、数据源与粒度，并让经过验证的指标定义跨Agent复用。\n\n【商业化方向】实施业务指标治理、面向行业的自然语言BI、语义层维护订阅、数据质量与问数验收咨询；已有单一固定报表的小客户不一定需要完整框架。\n\n【中国市场机会】游戏发行与电商可将渠道成本、注册、付费、退款、净收入、ROI写成可审核的统一指标；财务和运营共享口径。\n\n【可借鉴场景】先用脱敏只读数据库准备50个真实经营问题，由财务给标准SQL，测精确匹配、金额误差、可追溯性及人工修正时间。\n\n【风险】元数据可能不完整，自动发现不能替代业务专家；查询权限、个人信息、外部模型传输、数据库连接密钥与跨表泄露需隔离。\n\n【启发】AI问数的壁垒是经过认证的数据语义与验证集，而非再包装一个聊天界面。\n\n【明确判断】值得优先验证行业语义层，但先做小型指标字典及只读问数，证明正确率后才扩展。\n\n【指标与资料来源】Star增量：https://moststarred.com/trending；项目资料：https://github.com/NVIDIA/auto-ontology；指标窗口为来源站最新发布日榜，非严格滚动24小时。",
       "speed_up": "1.5倍",
       "selection_type": "历史项目加速",
-      "metric_kind": "partial_pacific_day",
-      "stars_today_metric": "美西11月28日00:00—16:20部分自然日新增Star（非滚动24h）",
-      "metric_observed_at": "2026-11-29T00:20:00Z",
+      "metric_kind": "daily_net_stars_latest_published",
+      "stars_today_metric": "MostStarred 最新日增榜：页面说明为截至 2026-11-29 的 last day；未公开精确起止时间，作为近24小时代理，不视为严格滚动24h。",
+      "metric_observed_at": "2026-11-30T00:03:21Z",
       "source_urls": [
         "https://trendrepo.dev/?sort=gained",
         "https://github.com/NVIDIA/auto-ontology"
@@ -20293,7 +20298,7 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "repo": "BaaRai/ARTEX",
       "risks": "安全工具具有真实攻击能力，只能用于明确授权资产。AGPL-3.0可能影响商业部署和衍生分发；自动生成漏洞结论不能直接等同合规审计意见。必须隔离凭据和测试资产。",
-      "metric_observed_at": "2026-11-17T23:20:00Z",
+      "metric_observed_at": "2026-11-30T00:03:21Z",
       "judgment": "★★★★☆。Star高但行业专业性和合规成本同样高；推荐研究授权安全审查与证据系统，不建议无安全团队的小公司直接进行自动外部渗透。",
       "business": "企业授权安全评估、开发前预检、漏洞复测与审计报告产品；适合结合安全工程师提供托管服务，而非以全自动渗透替代专业人员。",
       "target_users": "具有正式授权的企业安全团队、DevSecOps、专业渗透测试服务商，以及负责对自有网站进行安全回归的SaaS研发部门。",
@@ -20316,13 +20321,13 @@
       "past_solution": "用Nmap、Burp、浏览器和多个脚本人工拼接扫描、记录截图、写报告；也会使用通用LLM解释漏洞，但工具调用和证据管理相互分离。",
       "china_opportunity": "中国中小企业自有网站与会员系统需要低成本安全检查，但涉及网络安全法、数据出境、等级保护及测试授权边界。可优先提供测试环境安全回归和报告管理，而不是对公网无授权扫描。",
       "stars_today": 1078,
-      "metric_kind": "US_Pacific_partial_day_stars",
+      "metric_kind": "daily_net_stars_latest_published",
       "inspiration": "Agent安全商业化的支点是可审计执行过程、授权边界和证据，而不是更大胆的自主攻击。将‘产生证据的自动任务’做成管理服务比普通聊天包装更有价值。",
       "difference": "两个关联图谱和可证据回溯的HTTP流量记录，比‘聊天+漏洞扫描器’更可审计；审批、作用域和预算在执行路径内而非依赖提示词承诺。",
       "why": "美西部分自然日+1,541 Star、总6,634，2.5倍加速；自动化安全调查和可追溯证据链符合企业Agent治理趋势。项目近期是否发生营销或新版本传播尚无法独立归因。",
       "architecture": "Go服务端内嵌Next.js界面，以PostgreSQL保存任务与图数据；支持自有OpenAI兼容模型、Anthropic或Ollama；独立Worker可在多个模型供应商之间轮转。",
       "license": "AGPL-3.0",
-      "stars_today_metric": "US_Pacific_2026-11-17_00:00_to_15:20_PST",
+      "stars_today_metric": "MostStarred 最新日增榜：页面说明为截至 2026-11-29 的 last day；未公开精确起止时间，作为近24小时代理，不视为严格滚动24h。",
       "last_seen": "2026-11-30",
       "latest_analysis_date": "2026-11-30",
       "latest_rank": 5,
@@ -21798,9 +21803,9 @@
       "rank": 1,
       "speed_up": "2.1倍",
       "selection_type": "历史项目加速",
-      "metric_kind": "partial_pacific_day",
-      "stars_today_metric": "美西11月28日00:00—16:20部分自然日新增Star（非滚动24h）",
-      "metric_observed_at": "2026-11-29T00:20:00Z",
+      "metric_kind": "daily_net_stars_latest_published",
+      "stars_today_metric": "MostStarred 最新日增榜：页面说明为截至 2026-11-29 的 last day；未公开精确起止时间，作为近24小时代理，不视为严格滚动24h。",
+      "metric_observed_at": "2026-11-30T00:03:21Z",
       "source_urls": [
         "https://trendrepo.dev/?sort=gained",
         "https://github.com/pithings/unkernel"
@@ -22930,9 +22935,9 @@
       ],
       "speed_up": "21.7倍",
       "selection_type": "首次入库",
-      "metric_kind": "partial_pacific_day",
-      "stars_today_metric": "美西11月27日00:00—15:20部分自然日新增Star（非滚动24h）",
-      "metric_observed_at": "2026-11-27T23:20:00Z",
+      "metric_kind": "daily_net_stars_latest_published",
+      "stars_today_metric": "MostStarred 最新日增榜：页面说明为截至 2026-11-29 的 last day；未公开精确起止时间，作为近24小时代理，不视为严格滚动24h。",
+      "metric_observed_at": "2026-11-30T00:03:21Z",
       "source_urls": [
         "https://trendrepo.dev/?sort=gained",
         "https://github.com/google-gemini/demolab"
@@ -22979,9 +22984,9 @@
       ],
       "speed_up": "2.3倍",
       "selection_type": "首次入库",
-      "metric_kind": "partial_pacific_day",
-      "stars_today_metric": "美西11月28日00:00—16:20部分自然日新增Star（非滚动24h）",
-      "metric_observed_at": "2026-11-29T00:20:00Z",
+      "metric_kind": "daily_net_stars_latest_published",
+      "stars_today_metric": "MostStarred 最新日增榜：页面说明为截至 2026-11-29 的 last day；未公开精确起止时间，作为近24小时代理，不视为严格滚动24h。",
+      "metric_observed_at": "2026-11-30T00:03:21Z",
       "source_urls": [
         "https://trendrepo.dev/?sort=gained",
         "https://github.com/anomalyco/opencode-rune"
@@ -23227,7 +23232,10 @@
       "total_stars": "约2,500（GitHub 页面显示 2.5k）",
       "language": "Go / Tree-sitter / SQLite / Knowledge Graph / MCP / HTTP API",
       "latest_analysis_date": "2026-11-30",
-      "full_analysis": "【项目】Gortex｜https://github.com/zzet/gortex\n\n【热度指标】+337 Star（MostStarred 最新日增榜：页面说明为截至 2026-11-29 的 last day；未公开精确起止时间，作为近24小时代理，不视为严格滚动24h。）；总 Star 约2,500（GitHub 页面显示 2.5k）。\n\n【项目类型】新项目；首次入库。\n\n【通俗说明】面向AI Agent和IDE的本地代码智能引擎，将多仓库源码解析为带来源的知识图谱，通过CLI、MCP和HTTP API提供符号、调用链、跨仓库契约与影响分析。\n\n【目标用户】维护多仓库/大型代码库的研发团队、平台工程团队、使用Codex/Claude Code/Cursor的开发者、需要理解遗留系统的技术负责人。\n\n【核心问题】Agent常靠grep和逐文件读取理解代码，容易遗漏跨模块调用、接口契约和变更影响，消耗上下文且重复读取；新成员理解大型仓库也慢。\n\n【过去做法】人工代码搜索、IDE索引、ctags/LSP、静态分析、向量RAG和手写架构文档；这些方案通常分散，跨仓库调用关系和可验证来源不完整。\n\n【项目本质】Gortex是本地优先的代码智能引擎，基于Tree-sitter AST与编译级解析构建持久化图谱，再通过CLI、MCP Server、HTTP API和Web UI供人或Agent查询。\n\n【工作机制】索引仓库→解析符号和语法结构→解析引用、调用链、API契约和跨仓库关系→持久化到SQLite图存储→监听文件变化增量更新→Agent通过MCP查询调用链、影响面、数据流、重复代码和PR风险。\n\n【技术架构】Go单一二进制；Tree-sitter及多语言解析器；SQLite持久图存储；长期Daemon和文件系统Watcher；CLI/MCP stdio/HTTP v1 API；Web UI可视化图谱。README称支持257种语言/语法、19种Agent适配与175个可配置MCP工具。\n\n【近期热度与更新】MostStarred 最新日增榜 +337，项目此前未进入长期库，今天首次入库。官方 README称其支持257种语言/语法、跨仓库图索引、CLI/MCP/HTTP API、单一静态二进制和本地运行；可把调用链、影响分析、API契约与PR风险交给Agent查询。项目宣称最多减少50倍Token，并列出自己的Linux/VS Code基准；这些是作者口径，必须在真实代码库复测。\n\n【核心差异化】区别于纯向量RAG或grep，它以AST和带来源的图关系表达函数、类、调用链、HTTP路由及跨服务契约；支持多仓库、增量更新、编辑器未保存缓冲区和影响面分析，默认不把源码发到外部服务。\n\n【商业化方向】本地代码知识图谱、企业私有化代码搜索、跨仓库影响分析、PR风险审查、MCP工具包与研发效能咨询；可按开发席位、仓库数量或企业支持收费。\n\n【中国市场机会】国内游戏研发、广告投放后台和多项目SaaS团队常有多仓库、历史系统与文档不同步问题。可围绕“代码交接/变更影响/接口契约/Agent上下文治理”做私有化部署与中文服务。\n\n【可借鉴场景】选一个真实但非生产的多仓库项目，比较Gortex与grep/普通Agent读文件：索引时间、峰值内存、调用链准确率、变更影响召回率、Token消耗、开发者完成任务时间；同时测试索引增量和分支隔离。\n\n【风险】大型仓库索引可能占用数GB内存；解析器对语言和宏/反射等特性覆盖不同；图谱可能因分支或文件更新变旧；Token节省与准确率需独立复核。虽主打本地，仍需检查可选LLM/遥测配置与企业代码保密策略。\n\n【启发】AI Coding的下一个效率层可能不是更大的上下文窗口，而是让Agent只拿到经过结构化、带证据的必要上下文。\n\n【明确判断】值得优先试用并做小型集成；作为商业产品，不建议直接复制通用引擎，优先切入中文企业的多仓库交接、影响分析和私有化研发知识服务。\n\n【指标与资料来源】Star增量：https://moststarred.com/trending；项目资料：https://github.com/zzet/gortex；指标窗口为来源站最新发布日榜，非严格滚动24小时。"
+      "full_analysis": "【项目】Gortex｜https://github.com/zzet/gortex\n\n【热度指标】+337 Star（MostStarred 最新日增榜：页面说明为截至 2026-11-29 的 last day；未公开精确起止时间，作为近24小时代理，不视为严格滚动24h。）；总 Star 约2,500（GitHub 页面显示 2.5k）。\n\n【项目类型】新项目；首次入库。\n\n【通俗说明】面向AI Agent和IDE的本地代码智能引擎，将多仓库源码解析为带来源的知识图谱，通过CLI、MCP和HTTP API提供符号、调用链、跨仓库契约与影响分析。\n\n【目标用户】维护多仓库/大型代码库的研发团队、平台工程团队、使用Codex/Claude Code/Cursor的开发者、需要理解遗留系统的技术负责人。\n\n【核心问题】Agent常靠grep和逐文件读取理解代码，容易遗漏跨模块调用、接口契约和变更影响，消耗上下文且重复读取；新成员理解大型仓库也慢。\n\n【过去做法】人工代码搜索、IDE索引、ctags/LSP、静态分析、向量RAG和手写架构文档；这些方案通常分散，跨仓库调用关系和可验证来源不完整。\n\n【项目本质】Gortex是本地优先的代码智能引擎，基于Tree-sitter AST与编译级解析构建持久化图谱，再通过CLI、MCP Server、HTTP API和Web UI供人或Agent查询。\n\n【工作机制】索引仓库→解析符号和语法结构→解析引用、调用链、API契约和跨仓库关系→持久化到SQLite图存储→监听文件变化增量更新→Agent通过MCP查询调用链、影响面、数据流、重复代码和PR风险。\n\n【技术架构】Go单一二进制；Tree-sitter及多语言解析器；SQLite持久图存储；长期Daemon和文件系统Watcher；CLI/MCP stdio/HTTP v1 API；Web UI可视化图谱。README称支持257种语言/语法、19种Agent适配与175个可配置MCP工具。\n\n【近期热度与更新】MostStarred 最新日增榜 +337，项目此前未进入长期库，今天首次入库。官方 README称其支持257种语言/语法、跨仓库图索引、CLI/MCP/HTTP API、单一静态二进制和本地运行；可把调用链、影响分析、API契约与PR风险交给Agent查询。项目宣称最多减少50倍Token，并列出自己的Linux/VS Code基准；这些是作者口径，必须在真实代码库复测。\n\n【核心差异化】区别于纯向量RAG或grep，它以AST和带来源的图关系表达函数、类、调用链、HTTP路由及跨服务契约；支持多仓库、增量更新、编辑器未保存缓冲区和影响面分析，默认不把源码发到外部服务。\n\n【商业化方向】本地代码知识图谱、企业私有化代码搜索、跨仓库影响分析、PR风险审查、MCP工具包与研发效能咨询；可按开发席位、仓库数量或企业支持收费。\n\n【中国市场机会】国内游戏研发、广告投放后台和多项目SaaS团队常有多仓库、历史系统与文档不同步问题。可围绕“代码交接/变更影响/接口契约/Agent上下文治理”做私有化部署与中文服务。\n\n【可借鉴场景】选一个真实但非生产的多仓库项目，比较Gortex与grep/普通Agent读文件：索引时间、峰值内存、调用链准确率、变更影响召回率、Token消耗、开发者完成任务时间；同时测试索引增量和分支隔离。\n\n【风险】大型仓库索引可能占用数GB内存；解析器对语言和宏/反射等特性覆盖不同；图谱可能因分支或文件更新变旧；Token节省与准确率需独立复核。虽主打本地，仍需检查可选LLM/遥测配置与企业代码保密策略。\n\n【启发】AI Coding的下一个效率层可能不是更大的上下文窗口，而是让Agent只拿到经过结构化、带证据的必要上下文。\n\n【明确判断】值得优先试用并做小型集成；作为商业产品，不建议直接复制通用引擎，优先切入中文企业的多仓库交接、影响分析和私有化研发知识服务。\n\n【指标与资料来源】Star增量：https://moststarred.com/trending；项目资料：https://github.com/zzet/gortex；指标窗口为来源站最新发布日榜，非严格滚动24小时。",
+      "metric_kind": "daily_net_stars_latest_published",
+      "metric_observed_at": "2026-11-30T00:03:21Z",
+      "stars_today_metric": "MostStarred 最新日增榜：页面说明为截至 2026-11-29 的 last day；未公开精确起止时间，作为近24小时代理，不视为严格滚动24h。"
     }
   ],
   "recovery_note": "长期库保留全部真实非空历史分析；当日分析仅真实非空时覆盖，指标按来源注明严格差值/代理口径；公开数据没有私人笔记和评分。"
